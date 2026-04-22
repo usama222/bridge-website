@@ -22,7 +22,7 @@ class HrPortalClient
     {
         return $this->post(
             (string) config('bridge.hrportal.create_employee_endpoint', '/bridge/employee/create'),
-            $payload,
+             $payload,
 
             'HR portal employee creation failed.'
         );
